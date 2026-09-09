@@ -1,0 +1,13 @@
+name = "srg630"
+defaultTargets = ["SRGAll"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "64fbe722961f672fe20c1b43539821feedd1f36d"
+
+[[lean_lib]]
+name = "SRGAll"
+srcDir = "src"
+roots = ["SRGAll"]
+globs = ["SRGAll", "L6_EvenDet", "SRG_Core", "SRG_Spectra", "SRG_Trace", "SRG_KernelBasis", "SRG_Glue", "SRG_Bridge", "SRG_ModP", "SRG_PosDet", "SRG_Count", "SRG_CountQ", "SRG_Instances", "SRG_Mod4Arith", "SRG_Sanity", "SRG_Main", "SRG_InstanceLemmas", "SRG_All"]

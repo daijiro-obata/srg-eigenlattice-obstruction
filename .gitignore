@@ -1,0 +1,7 @@
+.lake/
+lake-packages/
+*.olean
+*.ilean
+*.hash
+build/
+.DS_Store
